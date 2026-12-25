@@ -1,0 +1,1 @@
+{"description":"Keep only the JSONL lines that parse as a top-level JSON object; grader mode reads /input/<id>.in and writes /output/<id>.out.","license":"MIT","main":"main.ts","name":"jsonl-object-filter-v2","scripts":{"test":"node test/run-tests.mjs"},"type":"module","version":"1.0.0"}
